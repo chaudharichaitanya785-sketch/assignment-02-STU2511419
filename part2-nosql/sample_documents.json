@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "E001",
+    "name": "Samsung 55-inch Smart TV",
+    "category": "Electronics",
+    "price": 55000,
+    "brand": "Samsung",
+    "warranty_years": 2,
+    "specifications": {
+      "screen_size": "55 inches",
+      "resolution": "4K",
+      "voltage": "220V"
+    },
+    "features": ["Smart TV", "HDR", "WiFi Enabled"],
+    "stock": 25
+  },
+  {
+    "_id": "C001",
+    "name": "Men's Casual Shirt",
+    "category": "Clothing",
+    "price": 1200,
+    "brand": "Zara",
+    "size_options": ["S", "M", "L", "XL"],
+    "material": "Cotton",
+    "color": "Blue",
+    "ratings": {
+      "average": 4.3,
+      "reviews": 120
+    },
+    "stock": 100
+  },
+  {
+    "_id": "G001",
+    "name": "Amul Milk 1L",
+    "category": "Groceries",
+    "price": 60,
+    "brand": "Amul",
+    "expiry_date": "2024-12-28",
+    "nutritional_info": {
+      "calories": 150,
+      "protein": "8g",
+      "fat": "8g"
+    },
+    "ingredients": ["Milk"],
+    "stock": 200
+  }
+]
